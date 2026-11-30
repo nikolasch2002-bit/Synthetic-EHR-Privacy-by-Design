@@ -33,9 +33,9 @@ The first complete version: milestones weeks 0 to 9 of the spec.
 ### Governance pack (week 9)
 
 - Pseudonymization, Art. 25 mapping, threat model and DPIA, each claim tied to a test that `tests/test_governance.py` checks exists; the README as the front page.
+- The legal documents (DPIA, Art. 25 mapping, model card) drafted by the assistant, then reviewed and accepted by the owner on 2026-11-30; the model card's EU AI Act text checked against EUR-Lex by the owner.
 
 ### Known open items
 
-- The legal documents (DPIA, Art. 25 mapping, model card's regulatory section) are drafts until the owner has rewritten them; the model card's EU AI Act text is to be checked against EUR-Lex.
 - ICD-10 titles wait for the WHO's written answer; ATC and LOINC names for the owner's reading of their terms.
 - No retention period, real authentication, or key rotation done on purpose yet.

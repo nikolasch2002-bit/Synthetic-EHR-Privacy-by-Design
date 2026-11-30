@@ -65,10 +65,10 @@ One logistic regression predicting hyperkalaemia (K⁺ ≥ 5.5 mmol/L) in the 30
 
 | Test set | AUROC | Brier score |
 | --- | ---: | ---: |
-| Logistic regression | 0.7662 | 0.0397 |
-| Rule score | 0.7351 | 0.0431 |
+| Logistic regression | 0.7227 | 0.0465 |
+| Rule score | 0.6748 | 0.0491 |
 
-All 11 coefficients are consistent with the planted values (within their 99% interval): [ml/RESULTS.md](ml/RESULTS.md). It is a statistical model of this project's own fake data: **it learns the generator, not medicine**, and says nothing about real patients. Model card: [governance/model-card.md](governance/model-card.md).
+All 11 coefficients are consistent with the planted values (within their 99% interval): [ml/RESULTS.md](ml/RESULTS.md). The split is drawn over the pseudonyms, so these numbers are from the split after the first key rotation; before it, AUROC was 0.766 against 0.735 ([pseudonymization.md](governance/pseudonymization.md), "Rotation log"). It is a statistical model of this project's own fake data: **it learns the generator, not medicine**, and says nothing about real patients. Model card: [governance/model-card.md](governance/model-card.md).
 
 ## Governance pack
 
@@ -84,7 +84,7 @@ Every document names the code or test behind each claim, and `tests/test_governa
 | [dpia.md](governance/dpia.md) | A DPIA-style checklist (Art. 35(7)) for the scenario "this holds real patient data" |
 | [model-card.md](governance/model-card.md) | The model's intended use, data, method, limits and regulatory position |
 
-The legal documents are drafts until the owner has rewritten them; each says so at the top.
+The legal documents (DPIA, Art. 25 mapping, model card) were drafted by the assistant and reviewed and accepted by the owner; each says so at the top, and the model card's AI Act section was checked against EUR-Lex.
 
 ## Run it yourself
 

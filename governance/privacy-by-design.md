@@ -1,6 +1,6 @@
 # Data protection by design and by default (GDPR Art. 25)
 
-> **Draft by the assistant, 2026-11-30, for the owner to rewrite.** A legal note: it describes what the law asks and what the system does; it is not legal advice. Article numbers refer to the GDPR (Regulation (EU) 2016/679). Written for the scenario "this system holds real patient data"; the data is in fact entirely fake.
+> **Drafted by the assistant; reviewed and accepted by the owner, 2026-11-30.** A legal note: it describes what the law asks and what the system does; it is not legal advice. Article numbers refer to the GDPR (Regulation (EU) 2016/679). Written for the scenario "this system holds real patient data"; the data is in fact entirely fake.
 
 Art. 25(1) asks the controller to build the principles of Art. 5 into the processing itself, "both at the time of the determination of the means for processing and at the time of the processing itself". Art. 25(2) asks that, by default, only the personal data necessary for each purpose is processed and made accessible. Below, each principle, what the system does about it, and where: every row names the code or test that shows it, and `tests/test_governance.py` checks the names.
 

@@ -59,3 +59,7 @@ union all
 select 'date keys that disagree with their timestamp', count(*)
 from marts.fact_encounter
 where start_date_key <> to_char(start_time, 'YYYYMMDD')::int
+
+-- Without an order, a union's rows may come back in any order, and did
+-- after a rebuild: sort them, so RESULTS.md changes only when a count does.
+order by check_name

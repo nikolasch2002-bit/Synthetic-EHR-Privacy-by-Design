@@ -1,6 +1,6 @@
 # Pseudonymization
 
-> **Draft by the assistant, 2026-11-30, for the owner to rewrite.** Built as if the data were real patients' data. Every claim names the code or test that backs it, and `tests/test_governance.py` checks that each named test exists.
+> **Drafted by the assistant; reviewed and accepted by the owner, 2026-11-30.** Built as if the data were real patients' data. Every claim names the code or test that backs it, and `tests/test_governance.py` checks that each named test exists.
 
 ## What is replaced, and with what
 
@@ -47,7 +47,15 @@ When the key may have leaked, or on a schedule:
 2. Rebuild: `python -m transform`, then `python -m ml`. Every pseudonym changes; nothing else in the marts does: `tests/test_marts.py::test_a_new_key_changes_every_pseudonym_and_nothing_else`.
 3. Note the date and the reason in a rotation log, kept with the key, not in the repository.
 
-**What rotation breaks, on purpose:** any pseudonym copied out before (an export, a researcher's notes, a row in `security.relink_log`) can no longer be linked to the new marts, and can be re-linked only with the old key. With real data, the old key would be destroyed, or archived under the steward's control for as long as the audit log must be answerable. *Not done yet: the key has not been rotated on purpose once, which the lessons file advises.*
+**What rotation breaks, on purpose:** any pseudonym copied out before (an export, a researcher's notes, a row in `security.relink_log`) can no longer be linked to the new marts, and can be re-linked only with the old key. With real data, the old key would be destroyed, or archived under the steward's control for as long as the audit log must be answerable.
+
+**Also changed by a rotation: the model's train/test split.** The split by patient is drawn over the pseudonyms (the model never sees the internal ID), so a new key puts different patients in the test set, and the test-set numbers move. The planted effects are still recovered; the metrics are not comparable across rotations.
+
+### Rotation log
+
+| Date | Why | What happened |
+| --- | --- | --- |
+| 2026-11-30 | First rotation on purpose, to practise it (docs/lessons-learned.md) | New key in `.env`, old key destroyed (the data is fake). All 40,000 pseudonyms changed, none stayed the same; the marts' row counts and every `marts_public` table were identical before and after, so the hosted database needed no republish. The model's split was redrawn: test AUROC 0.766 → 0.723 (rule score 0.735 → 0.675), test events 44 → 51; all 11 planted effects still recovered. The date and reason are also noted in `.env`, beside the key |
 
 ## What pseudonymization does not do
 

@@ -1,6 +1,6 @@
 # Data protection impact assessment (DPIA-style checklist)
 
-> **Draft by the assistant, 2026-11-30, for the owner to rewrite.** A legal note, not legal advice. Written for the scenario **"this system holds real patient data"**; the data is in fact entirely fake, generated from a seed, and no real person's data has been used at any stage. Article numbers refer to the GDPR (Regulation (EU) 2016/679). Points marked *to verify* need checking against the law's text or a privacy officer before they are relied on.
+> **Drafted by the assistant; reviewed and accepted by the owner, 2026-11-30.** A legal note, not legal advice. Written for the scenario **"this system holds real patient data"**; the data is in fact entirely fake, generated from a seed, and no real person's data has been used at any stage. Article numbers refer to the GDPR (Regulation (EU) 2016/679). Points marked *to verify* need checking against the law's text or a privacy officer before they are relied on.
 
 ## Is a DPIA needed?
 

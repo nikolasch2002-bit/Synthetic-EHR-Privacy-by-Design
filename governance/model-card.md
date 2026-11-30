@@ -1,6 +1,6 @@
 # Model card: hyperkalaemia after a RAAS-inhibitor start
 
-> **Draft by the assistant, 2026-11-27. The owner rewrites it before it counts** (the regulatory section is a legal note). Every number about the model's performance is in [ml/RESULTS.md](../ml/RESULTS.md) and [ml/results.json](../ml/results.json), written by the evaluation run (`python -m ml`); this card repeats none of them, so it cannot drift from them.
+> **Drafted by the assistant; reviewed and accepted by the owner, 2026-11-30.** The regulatory section is a legal note. Every number about the model's performance is in [ml/RESULTS.md](../ml/RESULTS.md) and [ml/results.json](../ml/results.json), written by the evaluation run (`python -m ml`); this card repeats none of them, so it cannot drift from them.
 
 ## What it is
 
@@ -50,14 +50,15 @@ Features are put on the planted formula's scale, so each coefficient can be comp
 - The planted formula used exact age and, for a missing result, the true level; the model sees the birth-year age and a missing flag. These differ slightly, on purpose: the model sees what an analyst would.
 - Where two starts' 30-day windows overlap, the earlier start's outcome decides both.
 - Calibration was not adjusted; the plot shows how far it is off.
+- One split, one test set: the metrics depend on which patients land in it. The split is drawn over the pseudonyms, so rotating the key redraws it, and the test-set metrics moved noticeably on the first rotation while the planted effects were still recovered (the numbers: [pseudonymization.md](pseudonymization.md), "Rotation log"). No confidence interval is given for the metrics.
 
 ## Privacy
 
 The model is trained on pseudonymized marts. Predictions are per start, so they stay in the database (`ml.raas_start_prediction`), never in the repository; a test checks that no pseudonym is in the results files. Only aggregates are published.
 
-## Regulatory position (draft legal note; to verify)
+## Regulatory position (legal note)
 
-*Not legal advice. Read from a third-party mirror of the published text ([artificialintelligenceact.eu](https://artificialintelligenceact.eu/article/3/)), because EUR-Lex did not load; the mirror may show later amendments. Check the wording against [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng) before relying on it.*
+*Not legal advice. The articles cited were checked by the owner against the official text on [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng) on 2026-11-30, and matched.*
 
 - **Is it an "AI system"?** Probably yes. The EU AI Act (Regulation (EU) 2024/1689), Art. 3(1), defines an AI system as a machine-based system that infers, from its input, how to generate outputs such as predictions. Recital 12 names machine-learning approaches that learn from data as techniques that enable inference. A logistic regression fitted to data learns its mapping from data. The **rule score is probably not** an AI system: Recital 12 excludes systems based on rules defined solely by natural persons.
 - **Does the Act apply here?** Probably not, in this form. Art. 2(8) excludes research, testing and development before an AI system is placed on the market or put into service, and Art. 2(6) excludes systems developed and put into service for the sole purpose of scientific research and development. This model is neither placed on the market nor put into service.
