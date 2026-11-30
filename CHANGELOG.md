@@ -38,4 +38,4 @@ The first complete version: milestones weeks 0 to 9 of the spec.
 ### Known open items
 
 - ICD-10 titles wait for the WHO's written answer; ATC and LOINC names for the owner's reading of their terms.
-- No retention period, real authentication, or key rotation done on purpose yet.
+- No retention period or real authentication. (The pseudonym key was rotated once on purpose before the release, [#26](https://github.com/nikolasch2002-bit/Synthetic-EHR-Privacy-by-Design/pull/26); the log is in [governance/pseudonymization.md](governance/pseudonymization.md). This line first said it had not been, and was corrected after the release.)
