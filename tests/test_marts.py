@@ -37,6 +37,23 @@ def mart_tables(c) -> list[str]:
     return [r[0] for r in rows]
 
 
+def test_the_key_is_in_no_dbt_file(built):
+    # The marts were just built with KEY_A. dbt never receives the key, so it
+    # cannot be in dbt's compiled SQL or logs (docs/lessons-learned.md).
+    dbt_dir = Path(__file__).resolve().parent.parent / "dbt"
+    files = [
+        p for d in ("target", "logs") for p in (dbt_dir / d).rglob("*") if p.is_file()
+    ]
+    assert files, "no dbt files to check: the build wrote none"
+    key = KEY_A.hex()
+    leaked = [
+        str(p)
+        for p in files
+        if key in p.read_text(encoding="utf-8", errors="ignore").lower()
+    ]
+    assert leaked == []
+
+
 # --- The pseudonym function ---
 
 
