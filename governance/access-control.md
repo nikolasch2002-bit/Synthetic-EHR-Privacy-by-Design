@@ -1,6 +1,6 @@
 # Access control
 
-> Built as if the data were real patients' data. Drafted by the assistant, 2026-11-27, from the owner's choices for week 7; for the owner's review.
+> Built as if the data were real patients' data. Drafted by the assistant, 2026-11-27, from the owner's choices for week 7; reviewed and accepted by the owner, 2026-11-30.
 
 Who may read what, enforced **inside the database** (PostgreSQL roles, grants and row-level security), so no application code can show more than its role allows. A test (`tests/test_access.py`) takes on each role and checks the matrix below cell by cell.
 

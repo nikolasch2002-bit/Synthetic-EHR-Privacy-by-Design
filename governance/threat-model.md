@@ -1,6 +1,6 @@
 # Threat model
 
-> **Draft by the assistant, 2026-11-30, for the owner to review.** Built as if the data were real patients' data. STRIDE (Spoofing, Tampering, Repudiation, Information disclosure, Denial of service, Elevation of privilege) over the trust boundaries in the spec's "Architecture". Every control names the test that checks it against the running system, and `tests/test_governance.py` checks the names; what is not controlled says so.
+> **Drafted by the assistant; reviewed and accepted by the owner, 2026-11-30.** Built as if the data were real patients' data. STRIDE (Spoofing, Tampering, Repudiation, Information disclosure, Denial of service, Elevation of privilege) over the trust boundaries in the spec's "Architecture". Every control names the test that checks it against the running system, and `tests/test_governance.py` checks the names; what is not controlled says so.
 
 ## The trust boundaries
 
