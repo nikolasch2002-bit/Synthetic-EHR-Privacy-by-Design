@@ -167,13 +167,13 @@ Query: [q7_data_quality.sql](q7_data_quality.sql)
 
 | check_name | failing_rows |
 | --- | --- |
+| date keys that disagree with their timestamp | 0 |
 | diagnoses after death | 0 |
+| fact rows whose patient is not in dim_patient | 0 |
+| lab results on a visit of another patient | 0 |
+| lab tests after death | 0 |
+| lab values outside physiological limits | 0 |
 | medicine periods starting after death | 0 |
+| visits after death | 0 |
 | visits before the history starts | 0 |
 | visits ending before they start | 0 |
-| date keys that disagree with their timestamp | 0 |
-| visits after death | 0 |
-| lab tests after death | 0 |
-| lab results on a visit of another patient | 0 |
-| lab values outside physiological limits | 0 |
-| fact rows whose patient is not in dim_patient | 0 |

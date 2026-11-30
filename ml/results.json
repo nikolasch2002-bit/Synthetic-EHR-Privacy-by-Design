@@ -3,171 +3,171 @@
     "patients": 2889,
     "starts_left_out_not_measured": 1187,
     "starts_measured": 3064,
-    "test_events": 44,
-    "test_starts": 920,
-    "train_events": 131,
-    "train_starts": 2144
+    "test_events": 51,
+    "test_starts": 936,
+    "train_events": 124,
+    "train_starts": 2128
   },
   "model": {
     "coefficients": {
-      "age_per_10_years_above_60": 0.2928,
-      "ckd": -0.3985,
-      "combination": 0.8722,
-      "diabetes": 0.8066,
-      "egfr_missing": 0.3229,
-      "egfr_per_10_below_60": 0.2969,
-      "female": 0.1793,
-      "heart_failure": 0.0447,
-      "loop_or_thiazide": -0.8088,
-      "potassium_missing": -0.313,
-      "potassium_per_mmol_above_4_5": 1.3568
+      "age_per_10_years_above_60": 0.2719,
+      "ckd": -0.2712,
+      "combination": 0.8739,
+      "diabetes": 0.7847,
+      "egfr_missing": -0.28,
+      "egfr_per_10_below_60": 0.3547,
+      "female": 0.247,
+      "heart_failure": 0.1651,
+      "loop_or_thiazide": -0.781,
+      "potassium_missing": 0.0967,
+      "potassium_per_mmol_above_4_5": 1.1635
     },
-    "intercept": -3.4468
+    "intercept": -3.6687
   },
   "recovery": {
     "confidence": 0.99,
     "features": {
       "age_per_10_years_above_60": {
-        "fitted_log_odds": 0.2928,
-        "fitted_odds_ratio": 1.3402,
+        "fitted_log_odds": 0.2719,
+        "fitted_odds_ratio": 1.3124,
         "odds_ratio_interval": [
-          1.0475,
-          1.7146
+          1.0073,
+          1.71
         ],
         "planted_log_odds": 0.25,
         "planted_odds_ratio": 1.284,
         "sign_right": true,
-        "standard_error": 0.0956,
+        "standard_error": 0.1027,
         "within_interval": true
       },
       "ckd": {
-        "fitted_log_odds": -0.3985,
-        "fitted_odds_ratio": 0.6713,
+        "fitted_log_odds": -0.2712,
+        "fitted_odds_ratio": 0.7625,
         "odds_ratio_interval": [
-          0.2959,
-          1.5229
+          0.335,
+          1.7351
         ],
         "planted_log_odds": 0.0,
         "planted_odds_ratio": 1.0,
         "sign_right": true,
-        "standard_error": 0.318,
+        "standard_error": 0.3192,
         "within_interval": true
       },
       "combination": {
-        "fitted_log_odds": 0.8722,
-        "fitted_odds_ratio": 2.3922,
+        "fitted_log_odds": 0.8739,
+        "fitted_odds_ratio": 2.3963,
         "odds_ratio_interval": [
-          1.0035,
-          5.7029
+          0.9752,
+          5.8885
         ],
         "planted_log_odds": 1.0,
         "planted_odds_ratio": 2.7183,
         "sign_right": true,
-        "standard_error": 0.3373,
+        "standard_error": 0.349,
         "within_interval": true
       },
       "diabetes": {
-        "fitted_log_odds": 0.8066,
-        "fitted_odds_ratio": 2.2403,
+        "fitted_log_odds": 0.7847,
+        "fitted_odds_ratio": 2.1917,
         "odds_ratio_interval": [
-          1.2782,
-          3.9267
+          1.2354,
+          3.8882
         ],
         "planted_log_odds": 0.5,
         "planted_odds_ratio": 1.6487,
         "sign_right": true,
-        "standard_error": 0.2179,
+        "standard_error": 0.2226,
         "within_interval": true
       },
       "egfr_missing": {
-        "fitted_log_odds": 0.3229,
-        "fitted_odds_ratio": 1.3811,
+        "fitted_log_odds": -0.28,
+        "fitted_odds_ratio": 0.7558,
         "odds_ratio_interval": [
-          0.4603,
-          4.1437
+          0.2662,
+          2.1462
         ],
         "planted_log_odds": 0.0,
         "planted_odds_ratio": 1.0,
         "sign_right": true,
-        "standard_error": 0.4265,
+        "standard_error": 0.4052,
         "within_interval": true
       },
       "egfr_per_10_below_60": {
-        "fitted_log_odds": 0.2969,
-        "fitted_odds_ratio": 1.3456,
+        "fitted_log_odds": 0.3547,
+        "fitted_odds_ratio": 1.4257,
         "odds_ratio_interval": [
-          1.0529,
-          1.7197
+          1.1137,
+          1.8252
         ],
         "planted_log_odds": 0.3,
         "planted_odds_ratio": 1.3499,
         "sign_right": true,
-        "standard_error": 0.0952,
+        "standard_error": 0.0959,
         "within_interval": true
       },
       "female": {
-        "fitted_log_odds": 0.1793,
-        "fitted_odds_ratio": 1.1964,
+        "fitted_log_odds": 0.247,
+        "fitted_odds_ratio": 1.2801,
         "odds_ratio_interval": [
-          0.7239,
-          1.9772
+          0.7606,
+          2.1546
         ],
         "planted_log_odds": 0.0,
         "planted_odds_ratio": 1.0,
         "sign_right": true,
-        "standard_error": 0.195,
+        "standard_error": 0.2021,
         "within_interval": true
       },
       "heart_failure": {
-        "fitted_log_odds": 0.0447,
-        "fitted_odds_ratio": 1.0457,
+        "fitted_log_odds": 0.1651,
+        "fitted_odds_ratio": 1.1795,
         "odds_ratio_interval": [
-          0.4566,
-          2.3953
+          0.4857,
+          2.8643
         ],
         "planted_log_odds": 0.0,
         "planted_odds_ratio": 1.0,
         "sign_right": true,
-        "standard_error": 0.3217,
+        "standard_error": 0.3445,
         "within_interval": true
       },
       "loop_or_thiazide": {
-        "fitted_log_odds": -0.8088,
-        "fitted_odds_ratio": 0.4454,
+        "fitted_log_odds": -0.781,
+        "fitted_odds_ratio": 0.458,
         "odds_ratio_interval": [
-          0.2284,
-          0.8686
+          0.2334,
+          0.8985
         ],
         "planted_log_odds": -0.7,
         "planted_odds_ratio": 0.4966,
         "sign_right": true,
-        "standard_error": 0.2593,
+        "standard_error": 0.2616,
         "within_interval": true
       },
       "potassium_missing": {
-        "fitted_log_odds": -0.313,
-        "fitted_odds_ratio": 0.7312,
+        "fitted_log_odds": 0.0967,
+        "fitted_odds_ratio": 1.1015,
         "odds_ratio_interval": [
-          0.2407,
-          2.2209
+          0.395,
+          3.0719
         ],
         "planted_log_odds": 0.0,
         "planted_odds_ratio": 1.0,
         "sign_right": true,
-        "standard_error": 0.4313,
+        "standard_error": 0.3982,
         "within_interval": true
       },
       "potassium_per_mmol_above_4_5": {
-        "fitted_log_odds": 1.3568,
-        "fitted_odds_ratio": 3.8837,
+        "fitted_log_odds": 1.1635,
+        "fitted_odds_ratio": 3.2012,
         "odds_ratio_interval": [
-          1.9098,
-          7.8977
+          1.6025,
+          6.3948
         ],
         "planted_log_odds": 1.2,
         "planted_odds_ratio": 3.3201,
         "sign_right": true,
-        "standard_error": 0.2756,
+        "standard_error": 0.2686,
         "within_interval": true
       }
     }
@@ -179,38 +179,38 @@
   },
   "test_set": {
     "baseline": {
-      "auroc": 0.7351,
-      "brier": 0.0431,
+      "auroc": 0.6748,
+      "brier": 0.0491,
       "calibration": {
         "observed": [
-          0.0187,
-          0.0458,
-          0.1292
+          0.0286,
+          0.059,
+          0.1258
         ],
         "predicted": [
-          0.0233,
-          0.0706,
-          0.151
+          0.0188,
+          0.0655,
+          0.1319
         ]
       }
     },
     "model": {
-      "auroc": 0.7662,
-      "brier": 0.0397,
+      "auroc": 0.7227,
+      "brier": 0.0465,
       "calibration": {
         "observed": [
-          0.0215,
-          0.0164,
-          0.0269,
-          0.0331,
-          0.1413
+          0.0213,
+          0.0106,
+          0.0484,
+          0.0535,
+          0.139
         ],
         "predicted": [
-          0.014,
-          0.0254,
-          0.0366,
-          0.055,
-          0.1608
+          0.0126,
+          0.0217,
+          0.0299,
+          0.0447,
+          0.1439
         ]
       }
     }
