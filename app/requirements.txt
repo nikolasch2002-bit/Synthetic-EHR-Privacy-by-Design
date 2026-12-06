@@ -3,5 +3,5 @@
 # uv.lock; tests/test_app.py checks they match.
 streamlit==1.67.0
 psycopg[binary]==3.3.9
-pandas==3.1.1
+pandas==3.1.2
 python-dotenv==1.2.4
